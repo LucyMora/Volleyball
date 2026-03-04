@@ -1,0 +1,34 @@
+<h1>Editar Partido</h1>
+
+<%= form_with(model: @match, local: true) do |f| %>
+  <div>
+    <%= f.label :team_home_id, "Equipo Local" %><br>
+    <%= f.collection_select :team_home_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
+  </div>
+
+  <div>
+    <%= f.label :team_away_id, "Equipo Visitante" %><br>
+    <%= f.collection_select :team_away_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
+  </div>
+
+  <div>
+    <%= f.label :date, "Fecha y Hora" %><br>
+    <%= f.datetime_select :date %>
+  </div>
+
+  <div>
+    <%= f.label :score_home, "Puntaje Local" %><br>
+    <%= f.number_field :score_home %>
+  </div>
+
+  <div>
+    <%= f.label :score_away, "Puntaje Visitante" %><br>
+    <%= f.number_field :score_away %>
+  </div>
+
+  <div>
+    <%= f.submit "Actualizar Partido" %>
+  </div>
+<% end %>
+
+<p><%= link_to "Volver al calendario", matches_path %></p>

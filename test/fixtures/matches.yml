@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  team_home: one
+  team_away: one
+  date: 2026-03-03 20:03:38
+  score_home: 1
+  score_away: 1
+
+two:
+  team_home: two
+  team_away: two
+  date: 2026-03-03 20:03:38
+  score_home: 1
+  score_away: 1
