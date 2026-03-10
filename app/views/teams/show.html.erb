@@ -1,26 +1,33 @@
-<h2>Partidos del equipo</h2>
-<ul>
-  <% @team.home_matches.each do |match| %>
-    <li>
-      Local vs <%= link_to match.team_away.name, team_path(match.team_away) %> -
-      <% if match.score_home && match.score_away %>
-        <%= match.score_home %> - <%= match.score_away %>
-      <% else %>
-        Pendiente
-      <% end %>
-      (<%= link_to "Ver Partido", match_path(match) %>)
-    </li>
-  <% end %>
+<h1><%= @team.name %></h1>
 
-  <% @team.away_matches.each do |match| %>
-    <li>
-      Visitante vs <%= link_to match.team_home.name, team_path(match.team_home) %> -
-      <% if match.score_home && match.score_away %>
-        <%= match.score_home %> - <%= match.score_away %>
-      <% else %>
-        Pendiente
-      <% end %>
-      (<%= link_to "Ver Partido", match_path(match) %>)
-    </li>
-  <% end %>
-</ul>
+<table border="1">
+
+<tr>
+<th>Opponent</th>
+<th>Date</th>
+<th>Score</th>
+</tr>
+
+<% @matches.each do |match| %>
+
+<tr>
+
+<td>
+
+<% if match.team_home == @team %>
+<%= match.team_away.name %>
+<% else %>
+<%= match.team_home.name %>
+<% end %>
+
+</td>
+
+<td><%= match.date %></td>
+
+<td><%= match.score_home %> - <%= match.score_away %></td>
+
+</tr>
+
+<% end %>
+
+</table>

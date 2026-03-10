@@ -1,0 +1,21 @@
+home_team,away_team,date,score_home,score_away
+Penn State,Nebraska,2025-12-10,3,1
+Wisconsin,Texas,2025-12-11,3,2
+Penn State,Wisconsin,2025-12-12,2,3
+Nebraska,Texas,2025-12-13,3,0
+Texas,Penn State,2025-12-14,1,3
+Halcons,Rockets,2026-06-01 18:00,3,1
+Tigers,Dragons,2026-06-02 19:00,2,2
+Sharks,Falcons,2026-06-03 20:00,1,0
+Warriors,Storm,2026-06-04 17:00,4,3
+Spartans,Panthers,2026-06-05 18:30,2,1
+Knights,Titans,2026-06-06 19:30,3,2
+Cyclones,Ravens,2026-06-07 20:00,0,0
+Blazers,Halcons,2026-06-08 18:00,1,3
+Rockets,Tigers,2026-06-09 19:00,2,1
+Dragons,Sharks,2026-06-10 20:00,1,1
+Falcons,Warriors,2026-06-11 17:30,0,2
+Storm,Spartans,2026-06-12 18:00,3,3
+Panthers,Knights,2026-06-13 19:30,2,0
+Titans,Cyclones,2026-06-14 20:00,1,2
+Ravens,Blazers,2026-06-15 18:30,3,1

@@ -1,13 +1,13 @@
 body {
   font-family: Arial, sans-serif;
-  background-color: #eef1ff;
+  background-color: #fff5f7;
   color: #333;
   margin: 20px;
 }
 
 h1, h2 {
   text-align: center;
-  color: #2c2f7f;
+  color: #e75480;
 }
 
 table {
@@ -26,16 +26,16 @@ th, td {
 }
 
 th {
-  background-color: #3b49df;
+  background-color: #ff8fab;
   color: white;
 }
 
 tr:nth-child(even) {
-  background-color: #f2f2f2;
+  background-color: #fff0f4;
 }
 
 a {
-  color: #3b49df;
+  color: #e75480;
   text-decoration: none;
   font-weight: bold;
 }
@@ -75,7 +75,7 @@ ul li:last-child {
 }
 
 .new-button a {
-  background-color: #3b49df;
+  background-color: #e75480;
   color: white;
   padding: 10px 18px;
   text-decoration: none;
@@ -84,7 +84,7 @@ ul li:last-child {
 }
 
 .new-button a:hover {
-  background-color: #2c36b3;
+  background-color: #d6456d;
 }
 
 /* Match cards */
@@ -133,7 +133,7 @@ ul li:last-child {
 
 .match-links a {
   text-decoration: none;
-  color: #3b49df;
+  color: #e75480;
   font-weight: bold;
 }
 
@@ -157,12 +157,12 @@ div.form-group {
 }
 
 input[type="submit"], button {
-  background-color: #3b49df;
+  background-color: #e75480;
   color: white;
   border: none;
   cursor: pointer;
 }
 
 input[type="submit"]:hover, button:hover {
-  background-color: #2c36b3;
+  background-color: #d6456d;
 }

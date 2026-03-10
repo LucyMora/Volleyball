@@ -2,7 +2,7 @@
 
 <p><strong>Local:</strong> <%= link_to @match.team_home.name, team_path(@match.team_home) %></p>
 <p><strong>Visitante:</strong> <%= link_to @match.team_away.name, team_path(@match.team_away) %></p>
-<p><strong>Fecha:</strong> <%= @match.date.strftime("%d/%m/%Y %H:%M") %></p>
+<p><strong>Fecha:</strong> <%= @match.date&.strftime("%d/%m/%Y %H:%M") %></p>
 <p><strong>Resultado:</strong>
   <% if @match.score_home && @match.score_away %>
     <%= @match.score_home %> - <%= @match.score_away %>

@@ -1,34 +1,36 @@
-<h1>Agregar Partido</h1>
+<h1>New Match</h1>
 
-<%= form_with(model: @match, local: true) do |f| %>
+<%= form_with model: @match, local: true do |form| %>
+
   <div>
-    <%= f.label :team_home_id, "Equipo Local" %><br>
-    <%= f.collection_select :team_home_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
+    <%= form.label :team_home_id, "Equipo Local" %><br>
+    <%= form.collection_select :team_home_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
   </div>
 
   <div>
-    <%= f.label :team_away_id, "Equipo Visitante" %><br>
-    <%= f.collection_select :team_away_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
+    <%= form.label :team_away_id, "Equipo Visitante" %><br>
+    <%= form.collection_select :team_away_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
   </div>
 
   <div>
-    <%= f.label :date, "Fecha y Hora" %><br>
-    <%= f.datetime_select :date %>
+    <%= form.label :date, "Fecha y Hora" %><br>
+    <%= form.datetime_select :date %>
   </div>
 
   <div>
-    <%= f.label :score_home, "Puntaje Local" %><br>
-    <%= f.number_field :score_home %>
+    <%= form.label :score_home, "Puntaje Local" %><br>
+    <%= form.number_field :score_home %>
   </div>
 
   <div>
-    <%= f.label :score_away, "Puntaje Visitante" %><br>
-    <%= f.number_field :score_away %>
+    <%= form.label :score_away, "Puntaje Visitante" %><br>
+    <%= form.number_field :score_away %>
   </div>
 
   <div>
-    <%= f.submit "Guardar Partido" %>
+    <%= form.submit "Create Match" %>
   </div>
+
 <% end %>
 
-<p><%= link_to "Volver al calendario", matches_path %></p>
+<p><%= link_to "Volver a los partidos", matches_path %></p>

@@ -1,6 +1,7 @@
 <h1>Editar Partido</h1>
 
 <%= form_with(model: @match, local: true) do |f| %>
+
   <div>
     <%= f.label :team_home_id, "Equipo Local" %><br>
     <%= f.collection_select :team_home_id, Team.all, :id, :name, prompt: "Seleccione un equipo" %>
@@ -29,6 +30,7 @@
   <div>
     <%= f.submit "Actualizar Partido" %>
   </div>
+
 <% end %>
 
 <p><%= link_to "Volver al calendario", matches_path %></p>
